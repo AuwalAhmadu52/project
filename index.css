@@ -1,0 +1,131 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+}
+.parent{
+    height: 70px;
+    background-color: orangered;
+}
+.parent .nav-bar{
+    display: flex;
+    justify-content: baseline;
+    gap: 100px;
+    margin-left: 50px auto;
+}
+.parent .nav-bar .logo{
+    display: flex;
+    gap: 40px;
+    margin-left: 20px;
+    padding: 10px;
+    
+}
+.parent .nav-bar .logo .first-nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: small;
+    gap: 20px;
+    height: 50px;
+}
+.parent .nav-bar .logo .first-nav li{
+    list-style: none;
+    padding: 9px; 
+    font-family: "Oswald", sans-serif;
+
+
+}
+.parent .nav-bar .logo .first-nav a{
+    text-decoration: none;
+    color: white;
+}
+.active, .nav-bar .logo .first-nav li:hover{
+    border-radius: 20px;
+    border: 1px solid white;
+   
+} 
+
+.parent .nav-bar .logo img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+
+}
+.parent .nav-bar .second-nav{
+    display: flex;
+    font-size: small;
+    align-items: center;
+    gap: 20px;
+
+}
+.parent .nav-bar .second-nav li{
+    list-style: none;
+    padding: 9px;
+    font-family: "Oswald", sans-serif;
+}
+.parent .nav-bar .second-nav a{
+    text-decoration: none;
+    color: white;
+}
+.child, .parent .nav-bar .second-nav li:hover{
+    border-radius: 15px;
+    background-color: rgb(250, 123, 77);
+    transition: 1.9s ease;
+}
+.sec1{
+    height: 75px;
+    background-color: rgb(248, 109, 59);
+}
+.sec1 ul{
+    display: flex;
+    font-size: small;
+    align-items: center;
+    height: 73px;
+    gap: 15px;
+    margin-left: 50px;
+}
+.sec1 ul li{
+    list-style: none;
+    padding: 7px;
+}
+.sec1 ul li a{
+    text-decoration: none;
+    color: white;
+    text-transform: capitalize;
+}
+.sec1 ul li:hover{
+    border: 1px solid white;
+    opacity: 1;
+    border-radius: 20px;
+    background-color: orangered;
+    transition: 1.6s ease;
+}.sec2{
+    height: 70vh;
+    background-color: orangered;
+}
+.sec2 .head{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding: 80px;
+}
+.sec2 .head .div1 h1 {
+  font-family: "Open Sans", sans-serif;
+  font-size: 4.5rem; 
+  border: 1px solid;
+  font-weight: bold;  
+  text-align: center; 
+}
+.sec2 .head .div2{
+    display: flex;
+    justify-content: center;
+}
+.sec2 .head .div2 p{
+    width: 65%;
+    padding: 30px;
+
+}
+
